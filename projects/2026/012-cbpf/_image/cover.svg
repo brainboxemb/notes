@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Code-based parametric CAD</title>
+  <desc id="desc">An abstract code editor beside an isometric mechanical part with two mounting holes and construction lines.</desc>
+  <defs>
+    <pattern id="grid" width="46" height="46" patternUnits="userSpaceOnUse">
+      <path d="M46 0H0V46" fill="none" stroke="#d7e5e5" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="800" fill="#eef3f3"/>
+  <rect width="1200" height="800" fill="url(#grid)" opacity=".55"/>
+  <!-- Abstract editor, with no text or product branding. -->
+  <rect x="95" y="185" width="420" height="420" rx="14" fill="#314b59"/>
+  <path d="M109 185H501Q515 185 515 199V244H95V199Q95 185 109 185Z" fill="#223b49"/>
+  <g fill="#a8c6c6"><circle cx="127" cy="215" r="7"/><circle cx="153" cy="215" r="7"/><circle cx="179" cy="215" r="7"/></g>
+  <g fill="none" stroke-linecap="round" stroke-width="12">
+    <path d="M128 284h67m24 0h174M128 327h102M255 327h111" stroke="#79c5bb"/>
+    <path d="M162 370h77m24 0h180M162 413h111m24 0h91M162 499h70m24 0h146" stroke="#dbe9e8"/>
+    <path d="M196 456h64m24 0h125" stroke="#e8b56d"/>
+    <path d="M128 542h107m24 0h103" stroke="#79c5bb"/>
+  </g>
+  <!-- Connection from code to geometry. -->
+  <path d="M536 395H607m-20-20 20 20-20 20" fill="none" stroke="#729b9d" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- CAD construction guides. -->
+  <g fill="none" stroke="#95b5b6" stroke-width="3" stroke-dasharray="9 10">
+    <path d="M647 412 833 305 1116 468 930 575Z"/>
+    <path d="M647 412V265M1116 468V321M833 305V158"/>
+    <path d="M647 265 833 158 1116 321"/>
+    <path d="M930 575V643"/>
+  </g>
+  <g fill="none" stroke="#9bb9bb" stroke-width="3" stroke-linecap="round">
+    <path d="M645 594 930 758 1117 650" transform="translate(0 -61)"/>
+    <path d="M642 526l12 22M924 688l12 22M1111 580l12 22"/>
+    <path d="M1090 329h45M1090 468h45M1135 329v139M1126 338l18-18M1126 477l18-18"/>
+  </g>
+  <!-- Isometric stepped mounting part. -->
+  <g stroke="#315765" stroke-width="5" stroke-linejoin="round">
+    <path d="M660 414 836 312 1100 464 924 566Z" fill="#c6e4df"/>
+    <path d="M660 414 924 566V610L660 458Z" fill="#62979c"/>
+    <path d="M924 566 1100 464V508L924 610Z" fill="#477784"/>
+    <!-- raised central boss -->
+    <path d="M750 401 836 351 1000 446 914 496Z" fill="#6ba6a8"/>
+    <path d="M750 401 914 496V426L750 331Z" fill="#82baba"/>
+    <path d="M914 496 1000 446V376L914 426Z" fill="#528893"/>
+    <path d="M750 331 836 281 1000 376 914 426Z" fill="#c9e6e1"/>
+    <!-- dark inner walls and light rim on top-facing holes -->
+    <ellipse cx="873" cy="354" rx="37" ry="22" fill="#365b68"/>
+    <path d="M838 356Q872 329 908 356Q897 374 873 376Q848 374 838 356Z" fill="#517e89" stroke="none"/>
+    <ellipse cx="741" cy="440" rx="24" ry="14" fill="#365b68"/>
+    <ellipse cx="1018" cy="479" rx="24" ry="14" fill="#365b68"/>
+  </g>
+  <g stroke="#da9e55" fill="none" stroke-width="4" stroke-linecap="round">
+    <path d="M873 318v-22m0 80v23M817 354h17m78 0h17"/>
+    <path d="M741 420v-12m0 46v12M1018 459v-12m0 46v12"/>
+  </g>
+</svg>
